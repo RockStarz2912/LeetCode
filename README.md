@@ -17,6 +17,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/RockStarz2912/LeetCode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RockStarz2912/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0389-find-the-difference](https://github.com/RockStarz2912/LeetCode/tree/master/0389-find-the-difference) |
 | [1768-merge-strings-alternately](https://github.com/RockStarz2912/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## Dynamic Programming
 |  |
@@ -46,4 +47,16 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RockStarz2912/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/RockStarz2912/LeetCode/tree/master/0389-find-the-difference) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/RockStarz2912/LeetCode/tree/master/0389-find-the-difference) |
+## Sorting
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/RockStarz2912/LeetCode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
