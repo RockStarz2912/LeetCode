@@ -73,6 +73,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/RockStarz2912/LeetCode/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/RockStarz2912/LeetCode/tree/master/0283-move-zeroes) |
+| [0896-monotonic-array](https://github.com/RockStarz2912/LeetCode/tree/master/0896-monotonic-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/RockStarz2912/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/RockStarz2912/LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Math
