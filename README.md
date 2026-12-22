@@ -11,6 +11,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RockStarz2912/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RockStarz2912/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0283-move-zeroes](https://github.com/RockStarz2912/LeetCode/tree/master/0283-move-zeroes) |
 | [1768-merge-strings-alternately](https://github.com/RockStarz2912/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -66,4 +67,8 @@
 | ------- |
 | [0242-valid-anagram](https://github.com/RockStarz2912/LeetCode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/RockStarz2912/LeetCode/tree/master/0389-find-the-difference) |
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/RockStarz2912/LeetCode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
