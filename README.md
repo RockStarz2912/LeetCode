@@ -7,6 +7,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/RockStarz2912/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/RockStarz2912/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0445-add-two-numbers-ii](https://github.com/RockStarz2912/LeetCode/tree/master/0445-add-two-numbers-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 | [0050-powx-n](https://github.com/RockStarz2912/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/RockStarz2912/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/RockStarz2912/LeetCode/tree/master/0067-add-binary) |
+| [0445-add-two-numbers-ii](https://github.com/RockStarz2912/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/RockStarz2912/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1041-robot-bounded-in-circle](https://github.com/RockStarz2912/LeetCode/tree/master/1041-robot-bounded-in-circle) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/RockStarz2912/LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -116,6 +118,7 @@
 ## Stack
 |  |
 | ------- |
+| [0445-add-two-numbers-ii](https://github.com/RockStarz2912/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/RockStarz2912/LeetCode/tree/master/0682-baseball-game) |
 ## Simulation
 |  |
